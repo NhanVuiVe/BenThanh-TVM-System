@@ -1,0 +1,7 @@
+D:\Education\SoftwareEngineering\Assignment1\TVM_Demo\TVM_Demo\bin\Debug\TVM_Demo.exe.config
+D:\Education\SoftwareEngineering\Assignment1\TVM_Demo\TVM_Demo\bin\Debug\TVM_Demo.exe
+D:\Education\SoftwareEngineering\Assignment1\TVM_Demo\TVM_Demo\bin\Debug\TVM_Demo.pdb
+D:\Education\SoftwareEngineering\Assignment1\TVM_Demo\TVM_Demo\obj\Debug\TVM_Demo.csproj.AssemblyReference.cache
+D:\Education\SoftwareEngineering\Assignment1\TVM_Demo\TVM_Demo\obj\Debug\TVM_Demo.csproj.CoreCompileInputs.cache
+D:\Education\SoftwareEngineering\Assignment1\TVM_Demo\TVM_Demo\obj\Debug\TVM_Demo.exe
+D:\Education\SoftwareEngineering\Assignment1\TVM_Demo\TVM_Demo\obj\Debug\TVM_Demo.pdb
